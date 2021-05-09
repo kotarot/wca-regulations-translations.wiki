@@ -54,6 +54,8 @@ https://github.com/thewca/wca-regulations/compare/official-2019-05-01...official
 
 ※「File changed」タブをクリックして見たいファイル名のところまでスクロールするとみることができます。
 
+翻訳では、文体や用語の統一のために、次のセクションで説明している「日本語の翻訳ガイドライン」を守るようにしてください。
+
 ### (4) 完成した日本語版のマークダウンファイルを送る
 
 完成した日本語版のマークダウンファイルを Teams 経由か電子メールで寺田宛に送ってください。
@@ -61,7 +63,7 @@ https://github.com/thewca/wca-regulations/compare/official-2019-05-01...official
 
 ※ GitHub の操作に慣れている方は、代わりに [wca-regulations-translations](https://github.com/thewca/wca-regulations-translations) をフォークして [kotarot:japanese-2021-05-01-draft ブランチ](https://github.com/kotarot/wca-regulations-translations/tree/japanese-2021-05-01-draft) 宛に PR を作成していただいても大丈夫です。まだ本家には PR を出さないでください。
 
-## (5) 全体レビューと修正期間
+### (5) 全体レビューと修正期間
 
 日本の WCA Delegates や寺田が全体をレビュー（確認）して問題なさそうかの判断や、必要に応じて修正を実施します。
 
