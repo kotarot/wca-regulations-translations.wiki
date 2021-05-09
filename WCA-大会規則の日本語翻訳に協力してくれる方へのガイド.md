@@ -43,12 +43,13 @@ https://www.worldcubeassociation.org/regulations/translations/japanese/
 - レギュレーション: https://raw.githubusercontent.com/thewca/wca-regulations-translations/master/japanese/wca-regulations.md
 - ガイドライン: https://raw.githubusercontent.com/thewca/wca-regulations-translations/master/japanese/wca-guidelines.md
 
-「名前を付けてページを保存」を利用してファイルをダウンロードして、ご自身の PC 等に保存してください。
+ウェブブラウザの「別名でページを保存」を利用してファイルをダウンロードして、ご自身の PC 等に保存してください。
 
 ### (3) 翻訳作業
 
 現在の日本語版のマークダウンファイルは、2019 年 5 月 1 日版 (1 つ前のバージョン) です。
 今回は最新版の 2020 年 1 月 1 日にアップデートしますので、原文で追加・変更されている部分（差分部分）を編集していただきます。
+マークダウンファイルはただのテキストファイルなので、メモ帳で編集ができます。[VS Code](https://code.visualstudio.com/Download) などのエディタを利用すると編集しながらプレビューを確認できるのでおすすめです。
 
 原文でどの部分が変更されているかは、次のリンクで確認してください。
 
