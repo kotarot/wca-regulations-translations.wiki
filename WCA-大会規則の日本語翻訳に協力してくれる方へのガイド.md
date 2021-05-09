@@ -58,7 +58,7 @@ https://github.com/thewca/wca-regulations/compare/official-2020-08-01...official
 
 ### (4) 完成した日本語版のマークダウンファイルを送る
 
-完成した日本語版のマークダウンファイルを Teams 経由か電子メールで寺田宛に送ってください。
+完成した日本語版のマークダウンファイルを Teams か電子メールで寺田宛に送ってください。
 メールアドレスが必要であれば Teams で聞いてください。
 
 ※ GitHub の操作に慣れている方は、代わりに [wca-regulations-translations](https://github.com/thewca/wca-regulations-translations) をフォークして [kotarot:japanese-2021-05-01-draft ブランチ](https://github.com/kotarot/wca-regulations-translations/tree/japanese-2021-05-01-draft) 宛に PR を作成していただいても大丈夫です。まだ本家には PR を出さないでください。
