@@ -50,7 +50,7 @@ https://www.worldcubeassociation.org/regulations/translations/japanese/
 
 原文でどの部分が変更されているかは、次のリンクで確認してください。
 
-https://github.com/thewca/wca-regulations/compare/official-2019-05-01...official-2020-01-01
+https://github.com/thewca/wca-regulations/compare/official-2020-08-01...official-2021-05-01
 
 ※「File changed」タブをクリックして見たいファイル名のところまでスクロールするとみることができます。
 
