@@ -11,10 +11,10 @@ Teams でお伝えしている通りにお願いします。
 
 各項目の詳細な内容は次のセクションで説明します。ここでは全体の流れがわかるように、まず各作業の概要を列挙します。
 
-(1) 自分の担当部分を確認する。
-(2) 2020 年 8 月 1 日バージョン (1 個前のバージョン) の **日本語版** のマークダウンファイル (`wca-regulations.md` と `wca-guidelines.md`) をダウンロードする。
-(3) 翻訳ガイドラインに可能な限り従うようにして、2021 年 5 月 1 日 (最新バージョン) で追加・変更・削除されている差分に対応する日本語を編集する。
-(4) 完成した日本語版のマークダウンファイルを寺田宛に送る。 (GitHub の操作に慣れている方は、代わりに [wca-regulations-translations](https://github.com/thewca/wca-regulations-translations) をフォークして [kotarot:japanese-2021-05-01-draft ブランチ](https://github.com/kotarot/wca-regulations-translations/tree/japanese-2021-05-01-draft) 宛に PR を作成していただいても大丈夫です。まだ本家には PR を出さないでください。)
+- (1) 自分の担当部分を確認する。
+- (2) 2020 年 8 月 1 日バージョン (1 個前のバージョン) の **日本語版** のマークダウンファイル (`wca-regulations.md` と `wca-guidelines.md`) をダウンロードする。
+- (3) 翻訳ガイドラインに可能な限り従うようにして、2021 年 5 月 1 日 (最新バージョン) で追加・変更・削除されている差分に対応する日本語を編集する。
+- (4) 完成した日本語版のマークダウンファイルを寺田宛に送る。 (GitHub の操作に慣れている方は、代わりに [wca-regulations-translations](https://github.com/thewca/wca-regulations-translations) をフォークして [kotarot:japanese-2021-05-01-draft ブランチ](https://github.com/kotarot/wca-regulations-translations/tree/japanese-2021-05-01-draft) 宛に PR を作成していただいても大丈夫です。まだ本家には PR を出さないでください。)
 
 ## 詳細な作業内容
 
