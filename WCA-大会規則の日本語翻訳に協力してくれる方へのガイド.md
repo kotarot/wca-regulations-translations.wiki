@@ -54,7 +54,9 @@ https://www.worldcubeassociation.org/regulations/translations/japanese/
 原文で追加・変更・削除されている部分（差分）は、次のリンクで確認してください。  
 https://github.com/thewca/wca-regulations/compare/official-2020-08-01...official-2021-05-01
 
-※「File changed」タブをクリックして見たいファイル名のところまでスクロールするとみることができます。
+※「File changed」タブをクリックして見たいファイル名のところまでスクロールすることで、差分を見ることができます。
+※ ファイルが大きいと初期画面では差分が隠れていますので、そのようなファイルは「Load diff」をクリックしてください。
+※ 赤字が削除部分で、緑色が追加部分を表しています。
 
 翻訳では、文体や用語の統一のために、次のセクションで説明している「日本語の翻訳ガイドライン」を守るようにしてください。
 
