@@ -35,7 +35,7 @@ WCAのサイトでは、大会規則の日本語版は次のページのよう�
 https://www.worldcubeassociation.org/regulations/translations/japanese/
 
 このウェブページを生成するもととなっているのは、マークダウンと呼ばれるテキストファイルです。
-日本語版のマークダウンファイルは次のURLにアップロードされています。
+日本語版の最新のマークダウンファイルは次の URL にアップロードされています。
 
 - レギュレーション: https://raw.githubusercontent.com/thewca/wca-regulations-translations/master/japanese/wca-regulations.md
 - ガイドライン: https://raw.githubusercontent.com/thewca/wca-regulations-translations/master/japanese/wca-guidelines.md
