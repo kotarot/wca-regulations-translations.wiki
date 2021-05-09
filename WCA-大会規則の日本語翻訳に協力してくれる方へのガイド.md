@@ -40,7 +40,7 @@ https://www.worldcubeassociation.org/regulations/translations/japanese/
 - レギュレーション: https://raw.githubusercontent.com/thewca/wca-regulations-translations/master/japanese/wca-regulations.md
 - ガイドライン: https://raw.githubusercontent.com/thewca/wca-regulations-translations/master/japanese/wca-guidelines.md
 
-「名前を付けてページを保存」を利用してファイルをダウンロードして保存することができます。
+「名前を付けてページを保存」を利用してファイルをダウンロードして、ご自身の PC 等に保存してください。
 
 ### (3)
 
