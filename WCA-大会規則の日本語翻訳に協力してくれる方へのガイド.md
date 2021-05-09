@@ -75,9 +75,9 @@ https://github.com/thewca/wca-regulations/compare/official-2020-08-01...official
 ## 日本語の翻訳ガイドライン
 
 日本語に翻訳するときに、文体や専門用語の統一の目的で可能な限り守っていただきたいルールがあります。
-内容はガイドラインとして以前まとめたことがありますので、以下の内容を確認してください。
+内容はガイドラインとして以下のドキュメントにまとめていますので、ご確認ください。
 
-- http://web.archive.org/web/20161115062349/http://jrca.cc/modules/d3forum/index.php?topic_id=438
+- https://github.com/thewca/wca-regulations-translations/tree/master/japanese#terminologies--%E7%94%A8%E8%AA%9E
 
 以上、どうぞよろしくお願いします。
 不明点がありましたら、Teams で **寺田晃太朗** 宛にお知らせください。
@@ -85,4 +85,7 @@ https://github.com/thewca/wca-regulations/compare/official-2020-08-01...official
 
 ## 参考ドキュメント
 
-- TBA
+- 大会規則更新時のアナウンス
+    - [WCA Regulations — May 2021 | World Cube Association](https://www.worldcubeassociation.org/posts/wca-regulations-may-2021)
+- 公式の翻訳ガイド
+    - [thewca/wca-regulations-translations: Translations of the WCA Regulations and Guidelines](https://github.com/thewca/wca-regulations-translations#translation-instructions)
