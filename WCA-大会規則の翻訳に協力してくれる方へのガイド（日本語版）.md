@@ -25,14 +25,25 @@ Teams でお伝えしている通りでお願いします。
 
 ### (2)
 
-WCAのサイトでは、大会規則の日本語版は次のページのように公開されています。
+WCAのサイトでは、大会規則の日本語版は次のページのように公開されています。  
 https://www.worldcubeassociation.org/regulations/translations/japanese/
 
-このウェブページを生成するもととなっているのは、マークダウンと呼ばれるテキストファイルです。 日本語版のマークダウンファイルは次のURLにアップロードされています。 https://raw.githubusercontent.com/thewca/wca-regulations-translations/master/japanese/wca-regulations.md 「名前を付けてページを保存」等の機能でファイルをダウンロードして保存することができます。
+このウェブページを生成するもととなっているのは、マークダウンと呼ばれるテキストファイルです。
+日本語版のマークダウンファイルは次のURLにアップロードされています。
+
+https://raw.githubusercontent.com/thewca/wca-regulations-translations/master/japanese/wca-regulations.md
+
+「名前を付けてページを保存」を利用してファイルをダウンロードして保存することができます。
 
 ### (3)
 
-現在の日本語版のマークダウンファイルは、2019年5月1日版 (1つ前のバージョン) です。 今回は最新版の2020年1月1日にアップデートしますので、原文で追加・変更されている部分（差分部分）を編集していただきます。 どこが変更されているのかは、次のリンクで確認できます。 https://github.com/thewca/wca-regulations/compare/official-2019-05-01...official-2020-01-01 ※「File changed」をクリックして見たいファイル名のところまでスクロールするとみることができます。
+現在の日本語版のマークダウンファイルは、2019 年 5 月 1 日版 (1 つ前のバージョン) です。
+今回は最新版の 2020 年 1 月 1 日にアップデートしますので、原文で追加・変更されている部分（差分部分）を編集していただきます。
+どこが変更されているのかは、次のリンクで確認できます。
+
+https://github.com/thewca/wca-regulations/compare/official-2019-05-01...official-2020-01-01
+
+※「File changed」をクリックして見たいファイル名のところまでスクロールするとみることができます。
 
 ### (4)
 
