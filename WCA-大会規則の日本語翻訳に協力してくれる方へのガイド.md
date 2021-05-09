@@ -37,7 +37,8 @@ https://www.worldcubeassociation.org/regulations/translations/japanese/
 このウェブページを生成するもととなっているのは、マークダウンと呼ばれるテキストファイルです。
 日本語版のマークダウンファイルは次のURLにアップロードされています。
 
-https://raw.githubusercontent.com/thewca/wca-regulations-translations/master/japanese/wca-regulations.md
+- レギュレーション: https://raw.githubusercontent.com/thewca/wca-regulations-translations/master/japanese/wca-regulations.md
+- ガイドライン: https://raw.githubusercontent.com/thewca/wca-regulations-translations/master/japanese/wca-guidelines.md
 
 「名前を付けてページを保存」を利用してファイルをダウンロードして保存することができます。
 
